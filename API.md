@@ -4,7 +4,7 @@
 
 - Parameters
 `sourceTable` - table
-  - `name` - **required** `string` - Name of the source
+  - `name` - **required** `string` - Name of the source. Has to be unique.
   - `get` - **required** `function` - Function that returns suggestions in QF format
   - `iconPath` - optional `string` - icon that will show up next to the suggestion. Icon is displayed in 16x16 texture
 <img width="724" height="73" alt="image" src="https://github.com/user-attachments/assets/30e6bff3-80d7-4e40-9f0f-2bb5630217bb" />
