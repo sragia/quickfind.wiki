@@ -13,7 +13,7 @@
 All suggestions uses these fields 
 - `type` - **required** string - Type of the suggestion - SPELL/ITEM/TOY/MOUNT/LUA. All of the lookup types can be found under `QuickFind.LOOKUP_TYPE`
 - `name` - **required** string - Name that shows up when you search
-- `id` - optional string - ID of the item
+- `id` - optional string - ID of the suggestion
 - `tags` - optional string - Additional texts that will be used in search. For example `name` is "Manaforge Omega" and `tags` have 'MO', typing MO will pull up this suggestion
 - `icon` - optional string - Icon that shows up next to the name. If missing empty texture will be shown. Can use fileIDs or full paths. Icon will always be square.
 
