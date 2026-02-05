@@ -16,6 +16,9 @@ All suggestions uses these fields
 - `id` - optional string - ID of the suggestion
 - `tags` - optional string - Additional texts that will be used in search. For example `name` is "Manaforge Omega" and `tags` have 'MO', typing MO will pull up this suggestion
 - `icon` - optional string - Icon that shows up next to the name. If missing empty texture will be shown. Can use fileIDs or full paths. Icon will always be square.
+- `label` - optional table - Define custom label to show up next to the suggestion
+  - `text` - **required** string - Text that shows up in the label
+  - `color` - optional table - Table with R,G,B values (`{1,0,0}`) to use for background of the label
 
 ### Lookup type specific fields
 
@@ -50,6 +53,10 @@ QuickFind:RegisterSource({
                name = 'Test Lua',
                tags = 'TEST',
                id = 'hello-custom',
+               label = {
+                  text = 'Custom',
+                  color = {1,0,0}
+               },
                lua = function(id)
                   print(id)
                end
@@ -59,6 +66,10 @@ QuickFind:RegisterSource({
                name = 'Test Spell',
                tags = 'TEST',
                id = 'hello-custom',
+               label = {
+                  text = 'Custom',
+                  color = {1,0,0}
+               },
                spellId = 116670,
                icon = 1360980
             },
@@ -67,6 +78,10 @@ QuickFind:RegisterSource({
                name = 'Test Toy',
                tags = 'TEST',
                id = 'hello-custom',
+               label = {
+                  text = 'Custom',
+                  color = {1,0,0}
+               },
                icon = 1360980,
                itemId = 187417
             },
@@ -75,6 +90,10 @@ QuickFind:RegisterSource({
                name = 'Test Item',
                tags = 'TEST',
                id = 'hello-custom',
+               label = {
+                  text = 'Custom',
+                  color = {1,0,0}
+               },
                itemId = 211495,
                icon = 1360980,
             },
@@ -83,6 +102,10 @@ QuickFind:RegisterSource({
                name = 'Test Mount',
                tags = 'TEST',
                id = 'hello-custom',
+               label = {
+                  text = 'Custom',
+                  color = {1,0,0}
+               },
                mountName = 'Arboreal Gulper'
             },
          }
